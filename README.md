@@ -42,6 +42,22 @@ Visit the [Quickstart Guide](https://docs.medusajs.com/learn/installation) to se
 
 Visit the [Docs](https://docs.medusajs.com/learn/installation#get-started) to learn more about our system requirements.
 
+## Installation
+
+```bash
+npm i #will take some time
+```
+
+### Postgres Setup
+```bash
+createdb -U postgres medusa 
+
+# Restore data in new DB
+psql -U postgres -d medusa -f medusa.sql
+```
+**Update .env file with Database URL**
+
+
 ## What is Medusa
 
 Medusa is a set of commerce modules and tools that allow you to build rich, reliable, and performant commerce applications without reinventing core commerce logic. The modules can be customized and used to build advanced ecommerce stores, marketplaces, or any product that needs foundational commerce primitives. All modules are open-source and freely available on npm.
